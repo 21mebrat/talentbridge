@@ -10,6 +10,7 @@ import databaseConfig from './database/config/database.config.js';
 
 import type { AllConfigType } from './config/config.type.js';
 import { typeOrmOptions } from './database/typeorm-options.js';
+import { UsersModule } from './users/users.module.js';
 
 @Module({
   imports: [
@@ -30,6 +31,8 @@ import { typeOrmOptions } from './database/typeorm-options.js';
           }),
         ),
     }),
+
+    UsersModule,
   ],
   controllers: [AppController],
   providers: [AppService],
