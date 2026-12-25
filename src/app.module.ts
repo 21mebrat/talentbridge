@@ -11,6 +11,7 @@ import databaseConfig from './database/config/database.config.js';
 import type { AllConfigType } from './config/config.type.js';
 import { typeOrmOptions } from './database/typeorm-options.js';
 import { UsersModule } from './users/users.module.js';
+import { RolesModule } from './roles/roles.module.js';
 
 @Module({
   imports: [
@@ -33,6 +34,7 @@ import { UsersModule } from './users/users.module.js';
     }),
 
     UsersModule,
+    RolesModule
   ],
   controllers: [AppController],
   providers: [AppService],
